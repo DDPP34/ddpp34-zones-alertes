@@ -1,11 +1,11 @@
 {
-  "syncedAt": "23/11/2026 18:47",
+  "syncedAt": "30/11/2026 19:50",
   "zoneStatus": {
     "11.03": [
       {
         "alerte": false,
         "critere": "Cumul 3 j à NARBONNE > 75",
-        "cumulActuel": 2.2,
+        "cumulActuel": 0,
         "inactif": false,
         "jours": 3,
         "prog": "J+1",
@@ -27,7 +27,7 @@
       {
         "alerte": false,
         "critere": "Cumul 3 j à NARBONNE > 75",
-        "cumulActuel": 2.2,
+        "cumulActuel": 0,
         "inactif": false,
         "jours": 3,
         "prog": "J+1",
@@ -49,7 +49,7 @@
       {
         "alerte": false,
         "critere": "Cumul 3J à NARBONNE > 75",
-        "cumulActuel": 2.2,
+        "cumulActuel": 0,
         "inactif": false,
         "jours": 3,
         "prog": "J+1",
@@ -71,7 +71,7 @@
       {
         "alerte": false,
         "critere": "Cumul 1J à LEUCATE > 30",
-        "cumulActuel": 0.2,
+        "cumulActuel": 0,
         "inactif": false,
         "jours": 1,
         "prog": "J+2",
@@ -83,7 +83,7 @@
       {
         "alerte": false,
         "critere": "Cumul J-1 à LEUCATE > 25",
-        "cumulActuel": 0.2,
+        "cumulActuel": 0,
         "inactif": true,
         "jours": 1,
         "prog": "J+2",
@@ -95,7 +95,7 @@
       {
         "alerte": false,
         "critere": "Cumul 2 j à AIGUES-MORTES > 40",
-        "cumulActuel": 1.6,
+        "cumulActuel": 0,
         "inactif": false,
         "jours": 2,
         "prog": "J+1",
@@ -107,7 +107,7 @@
       {
         "alerte": false,
         "critere": "Cumul 3 j à BEZIERS > 65",
-        "cumulActuel": 0.4,
+        "cumulActuel": 0,
         "inactif": false,
         "jours": 3,
         "prog": "J+1",
