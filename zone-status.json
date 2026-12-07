@@ -1,11 +1,11 @@
 {
-  "syncedAt": "30/11/2026 19:50",
+  "syncedAt": "07/12/2026 19:54",
   "zoneStatus": {
     "11.03": [
       {
         "alerte": false,
         "critere": "Cumul 3 j à NARBONNE > 75",
-        "cumulActuel": 0,
+        "cumulActuel": 0.4,
         "inactif": false,
         "jours": 3,
         "prog": "J+1",
@@ -15,7 +15,7 @@
       {
         "alerte": false,
         "critere": "Cumul 1 j à NARBONNE > 35",
-        "cumulActuel": 0,
+        "cumulActuel": 0.2,
         "inactif": false,
         "jours": 1,
         "prog": "J+1",
@@ -27,7 +27,7 @@
       {
         "alerte": false,
         "critere": "Cumul 3 j à NARBONNE > 75",
-        "cumulActuel": 0,
+        "cumulActuel": 0.4,
         "inactif": false,
         "jours": 3,
         "prog": "J+1",
@@ -37,7 +37,7 @@
       {
         "alerte": false,
         "critere": "Cumul 1 j à NARBONNE > 35",
-        "cumulActuel": 0,
+        "cumulActuel": 0.2,
         "inactif": false,
         "jours": 1,
         "prog": "J+1",
@@ -49,7 +49,7 @@
       {
         "alerte": false,
         "critere": "Cumul 3J à NARBONNE > 75",
-        "cumulActuel": 0,
+        "cumulActuel": 0.4,
         "inactif": false,
         "jours": 3,
         "prog": "J+1",
@@ -59,7 +59,7 @@
       {
         "alerte": false,
         "critere": "Cumul 1 j à NARBONNE > 35",
-        "cumulActuel": 0,
+        "cumulActuel": 0.2,
         "inactif": false,
         "jours": 1,
         "prog": "J+1",
